@@ -1,0 +1,11 @@
+C:\Learn_flutter\TodoSolution\DataAccess\bin\Debug\net10.0\DataAccess.deps.json
+C:\Learn_flutter\TodoSolution\DataAccess\bin\Debug\net10.0\DataAccess.dll
+C:\Learn_flutter\TodoSolution\DataAccess\bin\Debug\net10.0\DataAccess.pdb
+C:\Learn_flutter\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn_flutter\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfoInputs.cache
+C:\Learn_flutter\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfo.cs
+C:\Learn_flutter\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.csproj.CoreCompileInputs.cache
+C:\Learn_flutter\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.dll
+C:\Learn_flutter\TodoSolution\DataAccess\obj\Debug\net10.0\refint\DataAccess.dll
+C:\Learn_flutter\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.pdb
+C:\Learn_flutter\TodoSolution\DataAccess\obj\Debug\net10.0\ref\DataAccess.dll

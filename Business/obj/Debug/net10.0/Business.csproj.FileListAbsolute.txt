@@ -1,0 +1,15 @@
+C:\Learn_flutter\TodoSolution\Business\bin\Debug\net10.0\Business.deps.json
+C:\Learn_flutter\TodoSolution\Business\bin\Debug\net10.0\Business.dll
+C:\Learn_flutter\TodoSolution\Business\bin\Debug\net10.0\Business.pdb
+C:\Learn_flutter\TodoSolution\Business\bin\Debug\net10.0\DataAccess.dll
+C:\Learn_flutter\TodoSolution\Business\bin\Debug\net10.0\DataAccess.pdb
+C:\Learn_flutter\TodoSolution\Business\obj\Debug\net10.0\Business.csproj.AssemblyReference.cache
+C:\Learn_flutter\TodoSolution\Business\obj\Debug\net10.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn_flutter\TodoSolution\Business\obj\Debug\net10.0\Business.AssemblyInfoInputs.cache
+C:\Learn_flutter\TodoSolution\Business\obj\Debug\net10.0\Business.AssemblyInfo.cs
+C:\Learn_flutter\TodoSolution\Business\obj\Debug\net10.0\Business.csproj.CoreCompileInputs.cache
+C:\Learn_flutter\TodoSolution\Business\obj\Debug\net10.0\Business.csproj.Up2Date
+C:\Learn_flutter\TodoSolution\Business\obj\Debug\net10.0\Business.dll
+C:\Learn_flutter\TodoSolution\Business\obj\Debug\net10.0\refint\Business.dll
+C:\Learn_flutter\TodoSolution\Business\obj\Debug\net10.0\Business.pdb
+C:\Learn_flutter\TodoSolution\Business\obj\Debug\net10.0\ref\Business.dll
